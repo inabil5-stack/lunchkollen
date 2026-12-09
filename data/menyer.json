@@ -1,6 +1,6 @@
 {
-  "datum": "2026-12-08",
-  "uppdaterad": "2026-12-08T19:48:38+01:00",
+  "datum": "2026-12-09",
+  "uppdaterad": "2026-12-09T22:23:45+01:00",
   "exempel": false,
   "menyer": {
     "kung-carl": {
@@ -28,8 +28,8 @@
       "status": "ok",
       "ratter": [
         {
-          "typ": "kott",
-          "namn": "Book a table, starters, starters, deep-fried langoustine tails, parmesan and parsley mayonnaise",
+          "typ": "fisk",
+          "namn": "Menu - Our food and beverages | Sturehof, skip to content, our food and beverages, our food menu takes inspiration from ",
           "pris": 245
         },
         {
@@ -54,6 +54,11 @@
         },
         {
           "typ": "kott",
+          "namn": "Oyster Le Gris No:3",
+          "pris": 275
+        },
+        {
+          "typ": "kott",
           "namn": "/each, oyster Fine de Claire No:4",
           "pris": 65
         },
@@ -61,11 +66,6 @@
           "typ": "kott",
           "namn": "6p /12p / 24p, oyster plateau special, 2 x Champagne-mignonette, 2 x Passion fruit-chili, 2 x Jalapeño and granite",
           "pris": 220
-        },
-        {
-          "typ": "kott",
-          "namn": "Shrimp salad, avocado, eggs and Rhode Island-dressing",
-          "pris": 265
         }
       ],
       "kalla": "https://sturehof.com/en/menu/"
@@ -84,8 +84,8 @@
       "status": "ok",
       "ratter": [
         {
-          "typ": "fisk",
-          "namn": "Halstrad laxfilé, krossad potatis, dragonsås, haricots vets",
+          "typ": "kott",
+          "namn": "Fransk pepparbiff på nötfärs, grönpepparsås, haricots verts, pommes frites",
           "pris": 180
         },
         {
@@ -97,6 +97,31 @@
           "typ": "veg",
           "namn": "Panzerotti, Karl-Johan svampsås, parmesan, friterad ostronskivling",
           "pris": 185
+        },
+        {
+          "typ": "fisk",
+          "namn": "Halstrad laxfilé, halstrad laxfilé, svartris, grillad broccoli, citron, krassemajonnäs",
+          "pris": 215
+        },
+        {
+          "typ": "fisk",
+          "namn": "Klassisk räksallad, räkor, ägg, avokado, dill, Rhode Islanddressing",
+          "pris": 235
+        },
+        {
+          "typ": "kott",
+          "namn": "Steak Minute, grillad ryggbiff, tomatsallad, bearnaisesås, rödvinssås, pommes",
+          "pris": 240
+        },
+        {
+          "typ": "kott",
+          "namn": "Cheeseburgare, cheddarost, karamelliserad lök, tomat, dijonnaisekräm, pommes",
+          "pris": 210
+        },
+        {
+          "typ": "veg",
+          "namn": "Kycklingsallad, grönkål, quinoa, granatäpple, pumpafrön, citronette, krassemajonnäs",
+          "pris": 215
         }
       ],
       "kalla": "https://creme.se/meny"
@@ -104,11 +129,6 @@
     "supper": {
       "status": "ok",
       "ratter": [
-        {
-          "typ": "kott",
-          "namn": "Oven roasted pork / roasted potatoes / charred broccoli / steak sauce",
-          "pris": 185
-        },
         {
           "typ": "kott",
           "namn": "Grilled ocean perch / gremoulata / roasted potatoes / smokey mayonnaise",
@@ -143,6 +163,11 @@
           "typ": "kott",
           "namn": "Sweet potato fries / Parmigiano / coriander /",
           "pris": 95
+        },
+        {
+          "typ": "kott",
+          "namn": "Crispy prawns / pickled red cabbage / spicy mint cream /",
+          "pris": 195
         }
       ],
       "kalla": "https://www.supper.nu/stockholm"
@@ -422,9 +447,50 @@
       "kalla": "https://tures.se/#menyer"
     },
     "asian-post-office": {
-      "status": "fel",
-      "ratter": [],
-      "orsak": "HTTPSConnectionPool(host='static1.squarespace.com', port=443): Read timed out. (read timeout=15)"
+      "status": "ok",
+      "ratter": [
+        {
+          "typ": "kott",
+          "namn": "Virgin Thai Basil",
+          "pris": 95
+        },
+        {
+          "typ": "kott",
+          "namn": "APO Pink Lemonade, thai Basil / Lemon / Soda Water /, coconut Foam, grape / Rhubarb / Lemon / Soda Water",
+          "pris": 95
+        },
+        {
+          "typ": "kott",
+          "namn": "Blood Orange",
+          "pris": 188
+        },
+        {
+          "typ": "kott",
+          "namn": "Spicy Pineapple, hendrick’s Gin / St Germain- Elderflower, / Lime / Cucumber / Soda Water",
+          "pris": 188
+        },
+        {
+          "typ": "kott",
+          "namn": "Heineken Draft",
+          "pris": 78
+        },
+        {
+          "typ": "kott",
+          "namn": "A Ship Full of Pale Ale",
+          "pris": 88
+        },
+        {
+          "typ": "kott",
+          "namn": "Omaka AKA IPA",
+          "pris": 94
+        },
+        {
+          "typ": "kott",
+          "namn": "Cidraie Organic",
+          "pris": 82
+        }
+      ],
+      "kalla": "https://www.asianpostoffice.se/s/Lunch-v45.pdf"
     },
     "tako": {
       "status": "saknas",
@@ -530,8 +596,34 @@
       "kalla": "https://www.sushisukai.se/_files/ugd/8ee8f9_d6769b42096445b6bf542ba2cea6f509.pdf"
     },
     "eataly": {
-      "status": "saknas",
-      "ratter": [],
+      "status": "ok",
+      "ratter": [
+        {
+          "typ": "kott",
+          "namn": "Mezze maniche pasta med guanciale (griskind), Pecorino Romano DOP, äggula och svartpeppar, mezze maniche pasta with pork",
+          "pris": 145
+        },
+        {
+          "typ": "kott",
+          "namn": "Spaghetti med datterinotomatsås, extra jungfruolivolja, spaghetti with datterino tomato sauce, extra virgin olive oil",
+          "pris": 145
+        },
+        {
+          "typ": "kott",
+          "namn": "Spaghetti med datterinotomatsås, burrata, extra jungfruolivolja och basilika, spaghetti with datterino tomato sauce, bur",
+          "pris": 145
+        },
+        {
+          "typ": "kott",
+          "namn": "Burrata med körsbärstomater, soltorkade tomater, bakad, burrata with cherry tomatoes, sun‐dried tomatoes, roasted bell, ",
+          "pris": 145
+        },
+        {
+          "typ": "kott",
+          "namn": "Savoiardikex, kaffe, mascarponekräm och kakao, savoiardi biscuits, mascarpone cream, coffee and cocoa powder",
+          "pris": 145
+        }
+      ],
       "kalla": "https://www.eataly.se/en/news/todays-lunch-offer/"
     },
     "chokladfabriken": {
@@ -578,14 +670,14 @@
           "pris": 155
         },
         {
-          "typ": "fisk",
-          "namn": "Laxtartar, med vårlök, ingefära, pepparrotspäron, sobasås, rökt majonnäs & friterad wonton",
-          "pris": 215
+          "typ": "kott",
+          "namn": "Potatis- och västerbottenskroketter, med jalapenomajonnäs, picklad jalapeno, riven ost och krasse",
+          "pris": 170
         },
         {
           "typ": "kott",
-          "namn": "Friterat kalvbräss, med oxsvansragu, tryffelkräm, syltad svamp & lingon",
-          "pris": 225
+          "namn": "Varmrätter, älgwallenbergare, potatispuré, ärtor, schalottenlök, brynt smör & lingon",
+          "pris": 285
         }
       ],
       "kalla": "https://restaurangknut.se/upplandsgatan"
@@ -656,7 +748,7 @@
       "ratter": [
         {
           "typ": "kott",
-          "namn": "Marinerad majskyckling med potatisgratäng, och svampsås",
+          "namn": "Hemgjorda klassiska köttbullar med potatismos, gräddsås, pressgurka och rårörda lingon",
           "pris": 99
         },
         {
@@ -714,9 +806,9 @@
       "kalla": "https://dindinclub.se/meny/"
     },
     "monster-chicken": {
-      "status": "fel",
+      "status": "saknas",
       "ratter": [],
-      "orsak": "HTTPSConnectionPool(host='www.monsterchicken.se', port=443): Read timed out."
+      "kalla": "https://www.monsterchicken.se/menu"
     },
     "koyama": {
       "status": "saknas",
@@ -738,12 +830,12 @@
       "ratter": [
         {
           "typ": "kott",
-          "namn": "Suanla jiding, (starkt)",
+          "namn": "Originalet version av världens mest älskade maträtt, gongbao jiding, (Starkt)",
           "pris": 165
         },
         {
           "typ": "veg",
-          "namn": "Wokat entrecote med rödlök, paprika, salladslök, svartpeppar, ostronsås i stark chilisås, serverad med gurksallad och zh",
+          "namn": "Wokat entrecote (EU) med padron paprika, ostronsås, doubanjiang och Sichuan-pepparpulver, serverad med gurksallad och zh",
           "pris": 195
         },
         {
@@ -876,7 +968,7 @@
         },
         {
           "typ": "kott",
-          "namn": "Viltskavsgryta, rökt sidfläsk, tunnbröd, lingon, potatis- & palsternackspuré",
+          "namn": "Biff Lindström, saltgurka, morots- & persiljesmör, rostad potatis",
           "pris": 175
         }
       ],
@@ -1336,8 +1428,14 @@
       "orsak": "ingen menyadress"
     },
     "happy-rooster": {
-      "status": "saknas",
-      "ratter": [],
+      "status": "ok",
+      "ratter": [
+        {
+          "typ": "kott",
+          "namn": "Pulled Pork Bao",
+          "pris": 165
+        }
+      ],
       "kalla": "https://happyrooster.se/"
     },
     "brasserie-astoria": {
@@ -1954,14 +2052,8 @@
       "orsak": "ingen menyadress"
     },
     "john-scott-s-2": {
-      "status": "ok",
-      "ratter": [
-        {
-          "typ": "fisk",
-          "namn": "Pensionär, idag, 8/12, dagens kött, raggmunk med stekt fläsk och rårörda lingon, dagens fisk, ugnsbakad lax med rostade ",
-          "pris": 145
-        }
-      ],
+      "status": "saknas",
+      "ratter": [],
       "kalla": "https://johnscotts.se/kungstradgarden/veckans-lunch/"
     },
     "bageriet-kringlan": {
@@ -2112,22 +2204,22 @@
       "ratter": [
         {
           "typ": "kott",
-          "namn": "Klassisk köttfärslimpa, M. Potatismos, gräddsås, lingonröra & saltgurka",
+          "namn": "Dagens rätt 1: Smörstekt sejfilé, M. Kokt potatis, citronsås & örtsmör",
           "pris": 139
         },
         {
           "typ": "kott",
-          "namn": "Dagens pasta: Pasta Delizie, M. Färsk pasta, ricotta, skinka, béchamel & tomatsås",
+          "namn": "Dagens rätt 2: Grekisk färsbiff, M. Nötfärs, bulgur, tomatsås & tzatziki",
           "pris": 139
         },
         {
           "typ": "kott",
-          "namn": "Dagens pizza: Burrata, M, tomatsås, mozzarella & färsk Burrata",
-          "pris": 149
+          "namn": "Dagens pizza: Tryffelsalami, M, tomatsås, mozzarella & tryffelsalami",
+          "pris": 139
         },
         {
-          "typ": "kott",
-          "namn": "Dagens sallad: Caesarsallad, M. Blandad sallad, kyckling, grana padano, krutonger & caesardressing",
+          "typ": "fisk",
+          "namn": "Dagens sallad: Laxsallad, M, blandad sallad, laxfilé, bulgur, citronklyfta, ägghalva & romdressing",
           "pris": 139
         },
         {
@@ -2679,17 +2771,17 @@
         },
         {
           "typ": "kott",
-          "namn": "A. Kyckling i massaman curry & kokosmjÃ¶lk, toppas med jordnÃ¶tter Â°Â°, jasminris",
+          "namn": "A. KÃ¶ttbullar i paneng curry & kokosmjÃ¶lk Â°Â°Â°, jasminris",
           "pris": 149
         },
         {
-          "typ": "fisk",
-          "namn": "B. Grillspett med Scampi & jordnÃ¶tssÃ¥s Â°, jasminris",
+          "typ": "veg",
+          "namn": "B. Vegetariska vÃ¥rrullar med sweet chilisÃ¥s Â°, jasminris",
           "pris": 149
         },
         {
           "typ": "kott",
-          "namn": "C. Wokad Biff, grÃ¶nsaker i rÃ¶d currysÃ¥s Â°Â°Â°",
+          "namn": "C. Wokad Kyckling, grÃ¶nsaker i jordnÃ¶tssÃ¥s Â°",
           "pris": 149
         },
         {
@@ -3456,17 +3548,22 @@
       "ratter": [
         {
           "typ": "kott",
-          "namn": "Italiensk korv porcini svamp lÃ¶k vitlÃ¶k rosmarin tomatsÃ¥s serverad med saffrans risotto",
-          "pris": 160
-        },
-        {
-          "typ": "kott",
-          "namn": "Salsiccia, valnÃ¶tter, grÃ¤dde, spenat och parmesan",
+          "namn": "Med grÃ¤ddsÃ¥s, lingonsylt och potatismos",
           "pris": 160
         },
         {
           "typ": "fisk",
-          "namn": "Med blÃ¥musslor, calamari, rÃ¤kor, tomatsÃ¥s, och vitlÃ¶k",
+          "namn": "StrÃ¶brÃ¶d och parmesan gratinerad Lax med tomatsÃ¥s, grÃ¶nsaker och potatismos",
+          "pris": 160
+        },
+        {
+          "typ": "kott",
+          "namn": "Med stekt flÃ¤sk, vitlÃ¶k, och tomatsÃ¥s",
+          "pris": 160
+        },
+        {
+          "typ": "kott",
+          "namn": "RÃ¤kor, cocktailtomater ochcitrongrÃ¤ddsÃ¥s",
           "pris": 160
         },
         {
@@ -3486,12 +3583,7 @@
         },
         {
           "typ": "kott",
-          "namn": "Med grÃ¤ddsÃ¥s, lingonsylt och potatismos",
-          "pris": 160
-        },
-        {
-          "typ": "fisk",
-          "namn": "Gratinerad Lax med tomatsÃ¥s, grÃ¶nsaker, potatismos",
+          "namn": "Kapris, oliver, fefferoni, soltorkade tomater, tomatsÃ¥s, grÃ¶nsaker och koktpotatis",
           "pris": 160
         }
       ],
@@ -3749,9 +3841,50 @@
       "orsak": "ingen menyadress"
     },
     "arsenalen": {
-      "status": "fel",
-      "ratter": [],
-      "orsak": "HTTPSConnectionPool(host='static1.squarespace.com', port=443): Read timed out. (read timeout=15)"
+      "status": "ok",
+      "ratter": [
+        {
+          "typ": "kott",
+          "namn": "Kronenbourg 1664",
+          "pris": 85
+        },
+        {
+          "typ": "kott",
+          "namn": "Kronenbourg Blanc, flaska",
+          "pris": 90
+        },
+        {
+          "typ": "kott",
+          "namn": "Carlsberg Hof",
+          "pris": 75
+        },
+        {
+          "typ": "kott",
+          "namn": "Cidraie, alcohol Free",
+          "pris": 85
+        },
+        {
+          "typ": "kott",
+          "namn": "Brooklyn, Special Effects, jambon Noir de Bigorre, fransk lufttorkad skinka, Pyrenéerna",
+          "pris": 75
+        },
+        {
+          "typ": "fisk",
+          "namn": "24mån, 50g, À la Carte, caesarsallad 245/255, romansallad, caesardressing, krutonger & parmesan, kyckling & bacon / Räko",
+          "pris": 255
+        },
+        {
+          "typ": "kott",
+          "namn": "Omelette, ost & skinka / Fetaost & spenat, steak Tartare à la Arsenalen 185/315",
+          "pris": 195
+        },
+        {
+          "typ": "fisk",
+          "namn": "Rimmad Lax, steak Minute / Entrecôte 295/495",
+          "pris": 275
+        }
+      ],
+      "kalla": "https://www.bistroarsenalen.se/s/BistroArsenalenLunchMeny2026V45-dgrt.pdf"
     },
     "hawaii-poke-3": {
       "status": "saknas",
@@ -3865,12 +3998,7 @@
         },
         {
           "typ": "kott",
-          "namn": "Fläsklägg med pepparrotssås, persilja och rotmos",
-          "pris": 165
-        },
-        {
-          "typ": "fisk",
-          "namn": "Fiskgryta med saffran, räkor och aioli",
+          "namn": "Biff Stroganoff med ris och smetana",
           "pris": 165
         },
         {
@@ -3947,43 +4075,33 @@
       "ratter": [
         {
           "typ": "kott",
-          "namn": "till Fredag, 11:00 – 15:00",
-          "pris": 159
+          "namn": "kr, san Miguel Lager 1L 4.5%",
+          "pris": 120
         },
         {
           "typ": "kott",
-          "namn": "kr, frijoles, refried beans med ost och tortillachips av majs",
-          "pris": 115
-        },
-        {
-          "typ": "kott",
-          "namn": "kr, quesadilla, en majstortilla med ost",
-          "pris": 90
-        },
-        {
-          "typ": "kott",
-          "namn": "kr, la Güera, fläskkött, ost, chipotlemajonnäs, karamelliserad lök och ananas",
+          "namn": "kr, corona 4.5%",
           "pris": 175
         },
         {
           "typ": "kott",
-          "namn": "kr, campechano, nötkött, fläskkött, ost, chipotlemajonnäs, karamelliserad lök och guacamole",
-          "pris": 170
-        },
-        {
-          "typ": "veg",
-          "namn": "kr, el Yuka, vegetarisk eller vegansk burrito med ost, potatis, svamp och karamelliserad lök",
-          "pris": 170
+          "namn": "kr, charro Lager 4.5%",
+          "pris": 87
         },
         {
           "typ": "kott",
-          "namn": "kr, specialiteter, quesabirria",
-          "pris": 165
+          "namn": "kr, páramo Pale Ale 5.2%",
+          "pris": 89
         },
         {
           "typ": "kott",
-          "namn": "kr, caesarsallad, sallad, krutonger, parmesan, ägg, olivolja, citron och kyckling",
-          "pris": 195
+          "namn": "kr, to Øl – Implosion (alkoholfri)",
+          "pris": 120
+        },
+        {
+          "typ": "kott",
+          "namn": "kr, se Hela Menyn, utforska vårt fulla utbud av rätter och drycker, till Menyn",
+          "pris": 60
         }
       ],
       "kalla": "https://www.xulo.se/sv/lunch"
@@ -4406,17 +4524,17 @@
       "ratter": [
         {
           "typ": "kott",
-          "namn": "Kycklinglårfilé, med dragonsås, ugnsrostad klyftpotatis och rostad broccoli",
+          "namn": "Schnitzel, med rödvinssås och bearnaisesås, stekt potatis, gröna ärtor, citron och kapris",
           "pris": 145
         },
         {
           "typ": "fisk",
-          "namn": "kr, rödingfilé, med dillhollandaise, kokt potatis, smörslungad spenat, savoykål och citron",
+          "namn": "kr, rödspätta, med kokt potatis & Remouladsås",
           "pris": 145
         },
         {
           "typ": "kott",
-          "namn": "kr, kockens val, raggmunk med stekt rimmat fläsk och lingonsylt",
+          "namn": "kr, kockens val, biff med grönpepparsås, ris och saltgurka",
           "pris": 125
         }
       ],
@@ -4912,18 +5030,18 @@
         },
         {
           "typ": "kott",
-          "namn": "Avjut i våra kaféer",
+          "namn": "Avjut i våra kaféer, nyhet",
           "pris": 129
         },
         {
           "typ": "kott",
-          "namn": "Avjut i våra kaféer, nyhet",
-          "pris": 155
+          "namn": "Avjut i våra kaféer",
+          "pris": 165
         },
         {
           "typ": "kott",
           "namn": "Avjut i våra kaféer, logga in, registrera, glömt lösenordet?, din varukorg är tom, börja handla, integritetspolicy, anpa",
-          "pris": 165
+          "pris": 155
         }
       ],
       "kalla": "https://mrcake.se/sv/mrcakesortiment/matmrcake"
@@ -5009,43 +5127,43 @@
       "ratter": [
         {
           "typ": "kott",
-          "namn": "Plates, kimchi",
-          "pris": 75
+          "namn": "Light Lager (DRAFT 40 cl), omnipollo Pilsner",
+          "pris": 79
         },
         {
           "typ": "kott",
-          "namn": "Frisee Salad, Edamame beans, Rice Puffs & Sesame Dressing, baka Uma Kyuri",
-          "pris": 78
+          "namn": "Gluten-free, omnipollo Tokyo IPA",
+          "pris": 105
         },
         {
           "typ": "kott",
-          "namn": "Crisp cucumber with a sweet, sour and chili sauce, chicken Karaage, 105/125, with yuzu-kosho mayonnaise, sashimi",
-          "pris": 165
+          "namn": "Cocktails, tengu GT",
+          "pris": 110
         },
         {
           "typ": "kott",
-          "namn": "Sesame braised burdock root, lotus root & carrots, menbosha, fried shrimp toast with sweet chili sauce, edamame",
-          "pris": 65
+          "namn": "Gin, Tonic & Yuzu, negroni",
+          "pris": 155
         },
         {
           "typ": "kott",
-          "namn": "Edamame with lime and chilli salt, ramen, spicy Miso, chicken broth, miso, pork belly, egg, corn, onions and menma, shoy",
-          "pris": 195
+          "namn": "Gin, Berto & Campari, umeshu soda",
+          "pris": 155
         },
         {
           "typ": "kott",
-          "namn": "Chicken broth, miso, menma, corn, egg & pork belly, shio",
-          "pris": 210
+          "namn": "Umeshu & Soda, whiskey Highball",
+          "pris": 155
         },
         {
           "typ": "kott",
-          "namn": "Pork and Chicken Broth, menma, spring onion, egg, mussels & pork belly, tantanmen",
-          "pris": 210
+          "namn": "Japanese whiskey & soda, spicy Margarita",
+          "pris": 155
         },
         {
-          "typ": "veg",
-          "namn": "Chicken broth, sichuan pepper, sesame, menma, cashew nuts, egg & spicy pork mince, (We always have a vegetarian or vegan",
-          "pris": 80
+          "typ": "kott",
+          "namn": "Tequila, Cointreau,Chili-infused simple syrup & limejuice, non-alcoholic, rasberry soda",
+          "pris": 155
         }
       ],
       "kalla": "https://tengu.se/#tile-2"
@@ -5872,26 +5990,6 @@
       "ratter": [
         {
           "typ": "kott",
-          "namn": "Korv stroganoff med paprika, purjolÃ¶k, grÃ¤dde & tomat. Ris",
-          "pris": 129
-        },
-        {
-          "typ": "fisk",
-          "namn": "Torskrullad med rom- & vitt vinsÃ¥s, krÃ¤ftkÃ¶tt, broccoli & potatispurÃ©",
-          "pris": 135
-        },
-        {
-          "typ": "veg",
-          "namn": "Gnocchi med fÃ¤rsk salvia, grÃ¶n sparris, skirat smÃ¶r & fÃ¤rskriven Grana Padano",
-          "pris": 129
-        },
-        {
-          "typ": "kott",
-          "namn": "Stekt flÃ¤sk med lÃ¶ksÃ¥s, grÃ¶na Ã¤rtor & kokt potatis",
-          "pris": 129
-        },
-        {
-          "typ": "kott",
           "namn": "Varm kycklingsallad med chevrÃ©",
           "pris": 120
         },
@@ -5909,6 +6007,26 @@
           "typ": "kott",
           "namn": "RÃ¤ksallad med avocado & Ã¤gg",
           "pris": 129
+        },
+        {
+          "typ": "fisk",
+          "namn": "Tonfisksallad med Ã¤gg",
+          "pris": 137
+        },
+        {
+          "typ": "kott",
+          "namn": "Fetaostsallad med kalamataoliver",
+          "pris": 127
+        },
+        {
+          "typ": "kott",
+          "namn": "Italienska delikatesser, vi har nÃ¥gra av italiens goda ostar till vettiga priser;",
+          "pris": 127
+        },
+        {
+          "typ": "kott",
+          "namn": "Grana Padano 12 mÃ¥nader+ /kg",
+          "pris": 219
         }
       ],
       "kalla": "https://kungstensgatan12.gastrogate.com/lunch/"
@@ -5989,12 +6107,12 @@
       "ratter": [
         {
           "typ": "kott",
-          "namn": "Rostat kalvkött med slungad haricots",
+          "namn": "La Norma - Färska Maccheroni, friterad",
           "pris": 60
         },
         {
           "typ": "kott",
-          "namn": "verts, potatispuré, pepparsås",
+          "namn": "aubergine, tomatsås, vitlök, basilika, ricotta salata",
           "pris": 165
         },
         {
@@ -6152,7 +6270,7 @@
       "ratter": [
         {
           "typ": "kott",
-          "namn": "Pannbiff, äppelgräddsås, potatispuré, lingon och grönkål",
+          "namn": "Panerad schnitzel med chilibearnaise, råstekt potatis och haricotsvertssallad",
           "pris": 145
         }
       ],
@@ -6473,12 +6591,7 @@
       "ratter": [
         {
           "typ": "kott",
-          "namn": "I lunchen ingÃ¥r hembakat brÃ¶d, smÃ¶r, sallad, dryck samt kaffe / ThÃ©, MÃ¥ndag 7 december, tysk korvbricka med vinkokt",
-          "pris": 149
-        },
-        {
-          "typ": "kott",
-          "namn": "Panerad sejfilÃ© med curryremoulad, gurk & lÃ¶ksallad samt smÃ¶rslungad potatis",
+          "namn": "Pankopanerad kycklingfilÃ© med rÃ¶dcurrysÃ¥s, asiatisk kÃ¥lsallad (sesam) och ris",
           "pris": 149
         },
         {
@@ -6494,21 +6607,6 @@
         {
           "typ": "kott",
           "namn": "Angus biff med bearnaise, rÃ¶dvinssky & pommes",
-          "pris": 149
-        },
-        {
-          "typ": "kott",
-          "namn": "FlÃ¤skfilÃ©medaljonger med bearnaisesÃ¥s, rÃ¶dvinssky och pommes frites",
-          "pris": 149
-        },
-        {
-          "typ": "kott",
-          "namn": "Renskavspasta med ChevrÃ© och lingon",
-          "pris": 149
-        },
-        {
-          "typ": "veg",
-          "namn": "Vegetarisk pyttipanna med stekt Ã¤gg och inlagda rÃ¶dbetor",
           "pris": 149
         }
       ],
@@ -6907,8 +7005,13 @@
       "ratter": [
         {
           "typ": "fisk",
-          "namn": "Ugnsbakad koljafilé med betor, citron & kaprissmör(L)",
-          "pris": 175
+          "namn": "Halstrad rödingfilé med färsk pappardelle & soltorkad tomat-cheddarsås(L)(G)(Ä)",
+          "pris": 185
+        },
+        {
+          "typ": "kott",
+          "namn": "Panko-majsmjölpanerad fläskschnitzel med pico de gallosmör, lime & rostad potatis(L)(G)(Ä)",
+          "pris": 185
         },
         {
           "typ": "veg",
@@ -7372,27 +7475,27 @@
         },
         {
           "typ": "kott",
-          "namn": "Black & White med grilltomat & pommes Duchesse (SV), pork loin medallion Black & White with baked tomato & pommes Duches",
+          "namn": "Med persiljesmör, gröna ärtor, rödvinssky och pommes frites. (EU), breaded pork schnitzel with parsley butter, green pea",
           "pris": 185
         },
         {
           "typ": "kott",
-          "namn": "Seafood plateau",
-          "pris": 95
+          "namn": "Med dillkokt potatis, butter fried ling Grenoble with dill boiled potatoes",
+          "pris": 185
         },
         {
-          "typ": "kott",
-          "namn": "Fresh shrimps",
+          "typ": "fisk",
+          "namn": "Med röd curry, broccoli, bambuskott & jasminris, grilled salmon with red curry, broccoli, bamboo shoots & Jasmin rice",
           "pris": 185
         },
         {
           "typ": "kott",
-          "namn": "Smoked shrimps",
+          "namn": "Med salsa verde, spenat, citron & olivpotatis, butter fried ling with salsa verde, spinach, lemon & olive potatoes",
           "pris": 185
         },
         {
           "typ": "kott",
-          "namn": "Fresh lobster",
+          "namn": "Med sockerärta, citronsås & dillkokt potatis, almond baked haddock with sugar peas, lemon sauce & dill boiled potatoes",
           "pris": 185
         }
       ],
