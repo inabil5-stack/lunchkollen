@@ -1,6 +1,6 @@
 {
-  "datum": "2026-12-23",
-  "uppdaterad": "2026-12-23T15:03:13+01:00",
+  "datum": "2026-12-24",
+  "uppdaterad": "2026-12-24T15:06:42+01:00",
   "exempel": false,
   "menyer": {
     "kung-carl": {
@@ -69,8 +69,8 @@
       "ratter": [
         {
           "typ": "kott",
-          "namn": "Steak Minute, tomatsallad, pommes frites, bearnaisesås",
-          "pris": 195
+          "namn": "Julafton / stäng",
+          "pris": 180
         },
         {
           "typ": "kott",
@@ -81,31 +81,6 @@
           "typ": "veg",
           "namn": "Grillad spetskål, getostkräm, kryddigt, matvete, rostade hasselnötter, brynt smör",
           "pris": 185
-        },
-        {
-          "typ": "fisk",
-          "namn": "Halstrad laxfilé, halstrad laxfilé, svartris, grillad broccoli, citron, krassemajonnäs",
-          "pris": 215
-        },
-        {
-          "typ": "fisk",
-          "namn": "Klassisk räksallad, räkor, ägg, avokado, dill, Rhode Islanddressing",
-          "pris": 235
-        },
-        {
-          "typ": "kott",
-          "namn": "Steak Minute, grillad ryggbiff, tomatsallad, bearnaisesås, rödvinssås, pommes",
-          "pris": 240
-        },
-        {
-          "typ": "kott",
-          "namn": "Cheeseburgare, cheddarost, karamelliserad lök, tomat, dijonnaisekräm, pommes",
-          "pris": 210
-        },
-        {
-          "typ": "veg",
-          "namn": "Kycklingsallad, grönkål, quinoa, granatäpple, pumpafrön, citronette, krassemajonnäs",
-          "pris": 215
         }
       ],
       "kalla": "https://creme.se/meny"
@@ -615,9 +590,9 @@
       "orsak": "ingen menyadress"
     },
     "pom-friterie": {
-      "status": "saknas",
+      "status": "fel",
       "ratter": [],
-      "kalla": "https://pomfriterie.com/site/assets/files/1299/october_2026_website-1.pdf"
+      "orsak": "HTTPSConnectionPool(host='pomfriterie.com', port=443): Max retries exceeded with url: /site/assets/files/1299/october_2026_website-1.pdf (Caused by NewConnectionError(\"HTTPSConnection(host='pomfriteri"
     },
     "waipo": {
       "status": "ok",
@@ -721,7 +696,7 @@
         },
         {
           "typ": "kott",
-          "namn": "Marinerad fläskfilé med rostade potatis och bearnaisesås",
+          "namn": "Kycklingschnitzel med rostade potatis och kaprismajo",
           "pris": 99
         }
       ],
@@ -798,13 +773,8 @@
       "ratter": [
         {
           "typ": "kott",
-          "namn": "Originalet version av världens mest älskade maträtt, gongbao jiding, (Starkt)",
+          "namn": "Yuxiang jiding, (Starkt)",
           "pris": 165
-        },
-        {
-          "typ": "veg",
-          "namn": "Wokat entrecote (EU) med padron paprika, ostronsås, doubanjiang och Sichuan-pepparpulver, serverad med gurksallad och zh",
-          "pris": 195
         },
         {
           "typ": "veg",
@@ -1105,9 +1075,9 @@
       "orsak": "ingen menyadress"
     },
     "ted": {
-      "status": "saknas",
+      "status": "fel",
       "ratter": [],
-      "kalla": "https://www.restaurangted.se/meny/"
+      "orsak": "HTTPSConnectionPool(host='www.restaurangted.se', port=443): Max retries exceeded with url: /meny/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.restaurangted.se', port=443): Failed to estab"
     },
     "husman-s-deli": {
       "status": "saknas",
@@ -1272,8 +1242,43 @@
       "ratter": [
         {
           "typ": "kott",
-          "namn": "Celebrate fall break with a special omakase meal here at Kasai. Children’s menu, october 27–31, arrival before 6:00 p.m",
-          "pris": 135
+          "namn": "Heineken, 5.0%, Lager, Netherlands",
+          "pris": 98
+        },
+        {
+          "typ": "kott",
+          "namn": "Sitting Bulldog IPA, 6.4%, Ale, Sweden",
+          "pris": 115
+        },
+        {
+          "typ": "kott",
+          "namn": "Asahi, 5.2%, Lager, Japan",
+          "pris": 105
+        },
+        {
+          "typ": "kott",
+          "namn": "Asahi, 5.2%, 33 cl, Lager, Japan, lucky Dog, 5%, 33 cl, session ipa, Japan, briska Pear, 4.5%, 33 cl, Cider, Sweden",
+          "pris": 98
+        },
+        {
+          "typ": "kott",
+          "namn": "Celebrate New Year’s Eve at Kasai with an, exclusive set menu inspired by Japanese cuisine, enjoy a night of exceptional",
+          "pris": 98
+        },
+        {
+          "typ": "kott",
+          "namn": "Above The Clouds, koskenkorva Vodka, shochu, passionfruit, lemongrass, kaffir lime leaf",
+          "pris": 185
+        },
+        {
+          "typ": "kott",
+          "namn": "Fortune Teller, skagerrak gin, shochu, green apple, chervil",
+          "pris": 185
+        },
+        {
+          "typ": "kott",
+          "namn": "Kasai Spicy Margarita, 1800 tequila Silver, Mezcal, Green, chartreuse, Lime, Chili",
+          "pris": 185
         }
       ],
       "kalla": "https://kasai.se/stockholm/#matdryck"
@@ -1366,9 +1371,9 @@
       "kalla": "https://konstnarsbaren.se/brunch/"
     },
     "schmaltz": {
-      "status": "saknas",
+      "status": "fel",
       "ratter": [],
-      "kalla": "https://schmaltz.se/matdryck"
+      "orsak": "HTTPSConnectionPool(host='schmaltz.se', port=443): Max retries exceeded with url: /matdryck (Caused by NewConnectionError(\"HTTPSConnection(host='schmaltz.se', port=443): Failed to establish a new conn"
     },
     "watami": {
       "status": "saknas",
@@ -1380,7 +1385,7 @@
       "ratter": [
         {
           "typ": "kott",
-          "namn": "Pulled Pork Bao",
+          "namn": "Hainanese Chicken Rice",
           "pris": 165
         }
       ],
@@ -1668,20 +1673,9 @@
       "kalla": "http://www.kommendoren.se/index.php/lunch"
     },
     "lebanon-meza-lounge": {
-      "status": "ok",
-      "ratter": [
-        {
-          "typ": "veg",
-          "namn": "Falafel, halloumi, spenatpirog, hommus, labneh och mhamara, med bulgur, vitlökskräm och hommus, med fetaost, ris, grönsa",
-          "pris": 185
-        },
-        {
-          "typ": "veg",
-          "namn": "Chicken skewers, served with potato, wedges, garlic cream and hummus, falafel, halloumi, spinach pie, hommus, labneh and",
-          "pris": 185
-        }
-      ],
-      "kalla": "https://mezalounge.se/wp-content/uploads/2026/10/meza-ny-meza-lunchmeny-2026-10.pdf"
+      "status": "fel",
+      "ratter": [],
+      "orsak": "HTTPSConnectionPool(host='mezalounge.se', port=443): Max retries exceeded with url: /wp-content/uploads/2026/10/meza-ny-meza-lunchmeny-2026-10.pdf (Caused by NewConnectionError(\"HTTPSConnection(host='"
     },
     "izakaya-ninja": {
       "status": "saknas",
@@ -2034,7 +2028,7 @@
       "ratter": [
         {
           "typ": "kott",
-          "namn": "Pensionär, idag, 23/12, dagens kött, Á la carte lunch",
+          "namn": "Pensionär, idag, 24/12, dagens kött, god jul! Stängt",
           "pris": 145
         }
       ],
@@ -2061,11 +2055,6 @@
         {
           "typ": "kott",
           "namn": "MÃ¥ndag 21 december, âKalvfÃ¤rs JÃ¤rpar med grÃ¤ddsÃ¥s ,lingonsylt,inlagdgurka potatismos, âFlÃ¤sknoisette med bearn",
-          "pris": 155
-        },
-        {
-          "typ": "kott",
-          "namn": "âKalvfÃ¤rs JÃ¤rpar med grÃ¤ddsÃ¥s ,lingonsylt,inlagdgurka, potatismos, âFlÃ¤sknoisette med bearnaisesÃ¥s, pommesfrit",
           "pris": 155
         }
       ],
@@ -2118,9 +2107,9 @@
       "orsak": "ingen menyadress"
     },
     "sushi-oi": {
-      "status": "saknas",
+      "status": "fel",
       "ratter": [],
-      "kalla": "https://sushioi.se/#sidewidgetarea"
+      "orsak": "HTTPSConnectionPool(host='sushioi.se', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='sushioi.se', port=443): Failed to establish a new connection: [E"
     },
     "chioi": {
       "status": "saknas",
@@ -2172,8 +2161,8 @@
         },
         {
           "typ": "kott",
-          "namn": "DRICK: BERLINER PILSNER, PILSNER 5,0%, TYSKLAND",
-          "pris": 90
+          "namn": "OMELETT med krämig tryffelstuvad skogssvamp och grönsallad",
+          "pris": 185
         }
       ],
       "kalla": "https://nybrogatan38.com/lunch"
@@ -2198,7 +2187,7 @@
         },
         {
           "typ": "kott",
-          "namn": "Dagens sallad: Caesarsallad, M, blandad sallad, kyckling, krutonger, grana padano & caesardressing",
+          "namn": "Dagens sallad: Caesarsallad, M. Blandad sallad, kyckling, grana padano, krutonger & caesardressing",
           "pris": 139
         },
         {
@@ -2218,7 +2207,7 @@
         },
         {
           "typ": "veg",
-          "namn": "Tidemans vegetariska: Spenat -och fetaost bakelse, M. Blandad sallad & rödbetskräm",
+          "namn": "Tidemans vegetariska: Spenat- och fetaost bakelse, M. Blandad sallad & rödbetskräm",
           "pris": 150
         }
       ],
@@ -2362,7 +2351,7 @@
       "ratter": [
         {
           "typ": "kott",
-          "namn": "Håll dig uppdaterad, breakfast, all day & brunch, kids, deli, group Menu, nyårsafton All Day, breakfast, served until 11",
+          "namn": "Håll dig uppdaterad, breakfast, all day & brunch, nyårsafton All Day, kids, deli, group Menu, breakfast, served until 11",
           "pris": 115
         },
         {
@@ -2377,17 +2366,7 @@
         },
         {
           "typ": "kott",
-          "namn": "All day & brunch, för all Take Away gäller 6% moms, lunch of the week, pluma & Carrot, pluma, morotspuré,glögg glaze, br",
-          "pris": 185
-        },
-        {
-          "typ": "veg",
-          "namn": "Halloumi & Quinoa, friterad halloumi, quinoasallad, soltorkade tomater, friterad kapris, gurka, oliver, citron och fetao",
-          "pris": 175
-        },
-        {
-          "typ": "kott",
-          "namn": "Good stuff, jerusalem bagel, citron- & pepparschmear, krispig chiliolja",
+          "namn": "All day & brunch, för all Take Away gäller 6% moms, good stuff, jerusalem bagel, citron- & pepparschmear, krispig chilio",
           "pris": 75
         },
         {
@@ -2399,6 +2378,16 @@
           "typ": "kott",
           "namn": "A handful smoked shrimps, aioli, citron, smörstekt bröd från bageriet",
           "pris": 175
+        },
+        {
+          "typ": "veg",
+          "namn": "Falafel & hummus, falafel på svenska kikärtor, hummus, chili flakes",
+          "pris": 75
+        },
+        {
+          "typ": "kott",
+          "namn": "Tin can seafood, grillad citron, dill, aioli, rostat bröd från bageriet",
+          "pris": 140
         }
       ],
       "kalla": "https://urbandeli.se/sveavagen-takparken/#meny"
@@ -2680,50 +2669,9 @@
       "kalla": "https://www.barschiacciate.se/meny"
     },
     "rayavadee": {
-      "status": "ok",
-      "ratter": [
-        {
-          "typ": "kott",
-          "namn": "A. Kyckling i rÃ¶d curry & kokosmjÃ¶lk Â°Â°Â°, jasminris",
-          "pris": 149
-        },
-        {
-          "typ": "kott",
-          "namn": "B. Grillspett med FlÃ¤skkÃ¶tt & jordnÃ¶tssÃ¥s Â°, jasminris",
-          "pris": 149
-        },
-        {
-          "typ": "kott",
-          "namn": "C. Wokad Biff, grÃ¶nsaker & cashewnÃ¶tter Â°",
-          "pris": 149
-        },
-        {
-          "typ": "kott",
-          "namn": "Mixen: Kombination av de tre rÃ¤tterna",
-          "pris": 169
-        },
-        {
-          "typ": "kott",
-          "namn": "A. KÃ¶ttbullar i paneng curry & kokosmjÃ¶lk Â°Â°Â°, jasminris",
-          "pris": 149
-        },
-        {
-          "typ": "veg",
-          "namn": "B. Vegetariska vÃ¥rrullar med sweet chilisÃ¥s Â°, jasminris",
-          "pris": 149
-        },
-        {
-          "typ": "kott",
-          "namn": "C. Wokad Kyckling, grÃ¶nsaker i jordnÃ¶tssÃ¥s Â°",
-          "pris": 149
-        },
-        {
-          "typ": "kott",
-          "namn": "Mixen: Kombination av de tre rÃ¤tterna",
-          "pris": 169
-        }
-      ],
-      "kalla": "https://rayavadee.se/hem/lunchmeny.html"
+      "status": "fel",
+      "ratter": [],
+      "orsak": "HTTPSConnectionPool(host='rayavadee.se', port=443): Max retries exceeded with url: /hem/lunchmeny.html (Caused by NewConnectionError(\"HTTPSConnection(host='rayavadee.se', port=443): Failed to establis"
     },
     "espresso-house-4": {
       "status": "saknas",
@@ -2751,50 +2699,9 @@
       "orsak": "ingen menyadress"
     },
     "indian-stories": {
-      "status": "ok",
-      "ratter": [
-        {
-          "typ": "kott",
-          "namn": "4, paneer Shashliq",
-          "pris": 110
-        },
-        {
-          "typ": "kott",
-          "namn": "5, onion Bhadji",
-          "pris": 85
-        },
-        {
-          "typ": "kott",
-          "namn": "6, daal Soup, linssoppa, indiskkryddor, vitlök och tomatpuré",
-          "pris": 85
-        },
-        {
-          "typ": "kott",
-          "namn": "7, chicken Soup, kycklingfiléer med indiska kryddor, vitlök och koriander",
-          "pris": 110
-        },
-        {
-          "typ": "veg",
-          "namn": "8, veg Pakora",
-          "pris": 85
-        },
-        {
-          "typ": "kott",
-          "namn": "9, kyckling Sallad, grillade, kycklingfléer med gurka, tomat,rödlök, såsongssallad och yoghurt sås",
-          "pris": 105
-        },
-        {
-          "typ": "fisk",
-          "namn": "10, fish Chops",
-          "pris": 105
-        },
-        {
-          "typ": "kott",
-          "namn": "Vi serverar endast kyckling från svensk kronkyckling, 1, chicken Tikka Butter Masala (mild), grillade kycklingfiléer til",
-          "pris": 225
-        }
-      ],
-      "kalla": "https://www.colorofindia.se/indian-stories/"
+      "status": "fel",
+      "ratter": [],
+      "orsak": "HTTPSConnectionPool(host='www.colorofindia.se', port=443): Max retries exceeded with url: /indian-stories/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.colorofindia.se', port=443): Failed "
     },
     "german-beer-hall-gallerian": {
       "status": "saknas",
@@ -2812,8 +2719,49 @@
       "orsak": "ingen menyadress"
     },
     "strandvagen-1": {
-      "status": "saknas",
-      "ratter": [],
+      "status": "ok",
+      "ratter": [
+        {
+          "typ": "kott",
+          "namn": "Aioli, lemon & butter fried levain bread (whole is served with French fries)",
+          "pris": 205
+        },
+        {
+          "typ": "kott",
+          "namn": "& fredag, S1 Burgare, hängmörad burgare på 200g, karamelliserad lök, Gruyère, dijonnaise & pommes frites, 200g dry aged ",
+          "pris": 295
+        },
+        {
+          "typ": "kott",
+          "namn": "strandvägens Caesarsallad, kyckling, rökt sidfläsk, romansallad, parmesan, haricots verts, ägg 63 °C & caesardressing, c",
+          "pris": 255
+        },
+        {
+          "typ": "fisk",
+          "namn": "Förrätter, 285 sallad niÇoise, halstrad tonfisk, oliver, kapris, sardeller, vaxbönor, haricots verts, mixad sallad, pota",
+          "pris": 275
+        },
+        {
+          "typ": "veg",
+          "namn": "bagels, nybakade bagels toppade med pumpakärnor och solrosfrön & tomatkräm, freshly baked bagels topped with pumpkin see",
+          "pris": 95
+        },
+        {
+          "typ": "fisk",
+          "namn": "rimmad lax, dillstuvad potatis & citron, cured salmon with dill-stewed potatoes & lemon",
+          "pris": 285
+        },
+        {
+          "typ": "kott",
+          "namn": "Pimientos de padrón, friterade padrons med citron & havssalt, deep fried padrón peppers with lemon & sea salt",
+          "pris": 95
+        },
+        {
+          "typ": "kott",
+          "namn": "Gambas pil pil, chili, vitlök & grillad levain, gambas ‘pil pil’ with chili, garlic & grilled levain",
+          "pris": 225
+        }
+      ],
       "kalla": "https://strandvagen1.se/wp-content/uploads/2026/11/SV1-LUNCH-A3-Vecka-45.pdf"
     },
     "oves-hjulkorv": {
@@ -2868,50 +2816,9 @@
       "kalla": "https://www.menomale.se/meny"
     },
     "saya-sushi": {
-      "status": "ok",
-      "ratter": [
-        {
-          "typ": "kott",
-          "namn": "10 bitar  15 bitar",
-          "pris": 159
-        },
-        {
-          "typ": "kott",
-          "namn": "10 bitar  15 bitar",
-          "pris": 159
-        },
-        {
-          "typ": "kott",
-          "namn": "10 bitar  15 bitar, sushi",
-          "pris": 189
-        },
-        {
-          "typ": "veg",
-          "namn": "Mango, avokado, edamamebönor, sjögrässallad, gurka, salladslök, ingefära, soja, ris, extra lax, tonfisk, kyckling, tofu,",
-          "pris": 159
-        },
-        {
-          "typ": "kott",
-          "namn": "Allergener? Fråga gärna vår personal",
-          "pris": 189
-        },
-        {
-          "typ": "fisk",
-          "namn": "Sjögrässallad, edamamebönor, kimchi, bläckfisksallad, tillbehör",
-          "pris": 149
-        },
-        {
-          "typ": "kott",
-          "namn": "Labrune Chardonnay, Frankrike, castelnuovo Pinot Grigio delle Venezie DOC",
-          "pris": 79
-        },
-        {
-          "typ": "kott",
-          "namn": "Sake shot, japansk sakeprovning - 4 sorter",
-          "pris": 149
-        }
-      ],
-      "kalla": "https://www.sayasushi.se/menyer"
+      "status": "fel",
+      "ratter": [],
+      "orsak": "HTTPSConnectionPool(host='www.sayasushi.se', port=443): Max retries exceeded with url: /menyer (Caused by NewConnectionError(\"HTTPSConnection(host='www.sayasushi.se', port=443): Failed to establish a "
     },
     "miss-clara": {
       "status": "ok",
@@ -2986,9 +2893,9 @@
       "orsak": "ingen menyadress"
     },
     "harry-b-james": {
-      "status": "saknas",
+      "status": "fel",
       "ratter": [],
-      "kalla": "https://harrybjames.se/#hbjmeny"
+      "orsak": "HTTPSConnectionPool(host='harrybjames.se', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='harrybjames.se', port=443): Failed to establish a new connec"
     },
     "subway-4": {
       "status": "saknas",
@@ -3058,50 +2965,9 @@
       "kalla": "https://ikkisushibar.se/lunchmeny/"
     },
     "saya": {
-      "status": "ok",
-      "ratter": [
-        {
-          "typ": "kott",
-          "namn": "10 bitar  15 bitar",
-          "pris": 159
-        },
-        {
-          "typ": "kott",
-          "namn": "10 bitar  15 bitar",
-          "pris": 159
-        },
-        {
-          "typ": "kott",
-          "namn": "10 bitar  15 bitar, sushi",
-          "pris": 189
-        },
-        {
-          "typ": "veg",
-          "namn": "Mango, avokado, edamamebönor, sjögrässallad, gurka, salladslök, ingefära, soja, ris, extra lax, tonfisk, kyckling, tofu,",
-          "pris": 159
-        },
-        {
-          "typ": "kott",
-          "namn": "Allergener? Fråga gärna vår personal",
-          "pris": 189
-        },
-        {
-          "typ": "fisk",
-          "namn": "Sjögrässallad, edamamebönor, kimchi, bläckfisksallad, tillbehör",
-          "pris": 149
-        },
-        {
-          "typ": "kott",
-          "namn": "Labrune Chardonnay, Frankrike, castelnuovo Pinot Grigio delle Venezie DOC",
-          "pris": 79
-        },
-        {
-          "typ": "kott",
-          "namn": "Sake shot, japansk sakeprovning - 4 sorter",
-          "pris": 149
-        }
-      ],
-      "kalla": "https://sayasushi.se/menyer"
+      "status": "fel",
+      "ratter": [],
+      "orsak": "HTTPSConnectionPool(host='sayasushi.se', port=443): Max retries exceeded with url: /menyer (Caused by NewConnectionError(\"HTTPSConnection(host='sayasushi.se', port=443): Failed to establish a new conn"
     },
     "joe-the-juice-5": {
       "status": "saknas",
@@ -3168,8 +3034,8 @@
           "pris": 157
         },
         {
-          "typ": "fisk",
-          "namn": "med räkmajo, sockerärtor & kokt potatis",
+          "typ": "kott",
+          "namn": "med romsås, dillpicklad gurka & kokt potatis",
           "pris": 162
         },
         {
@@ -3226,50 +3092,9 @@
       "orsak": "ingen menyadress"
     },
     "tabbouli-street": {
-      "status": "ok",
-      "ratter": [
-        {
-          "typ": "veg",
-          "namn": "Mixed Meze Grill, grillad högrevsfärs, grillad kycklingfilé, yoghurt, hommus, aubergineröra, paprikaröra, vitlökskräm, o",
-          "pris": 185
-        },
-        {
-          "typ": "veg",
-          "namn": "Vegan Stuff, hommus, aubergineröra, paprikaröra, spenatröra, mousaka, vinbladsdolmar, blomkål, falafel, tabbouli, lins o",
-          "pris": 155
-        },
-        {
-          "typ": "kott",
-          "namn": "Shish Kafta 1",
-          "pris": 60
-        },
-        {
-          "typ": "kott",
-          "namn": "Shish Tauk, grillad kycklingfilé, sallad, vitlökskräm, yoghurt, grillade tomater, paprikaröra",
-          "pris": 160
-        },
-        {
-          "typ": "veg",
-          "namn": "Falafel, friterade kikärtor, hommus, blomkål, tabbouli, sesamsås, sallad, picklade grönsaker, chicken Shaworma 1",
-          "pris": 160
-        },
-        {
-          "typ": "veg",
-          "namn": "Falafel Salad, friterade kikärtor, blandsallad, tomat, picklade grönsaker, gurka, aubergine, rödbeta, sesam, vallmofrö, ",
-          "pris": 160
-        },
-        {
-          "typ": "fisk",
-          "namn": "Salmon Salad, laxfile, blandsallad, gurka, tomat, sesamsås",
-          "pris": 169
-        },
-        {
-          "typ": "kott",
-          "namn": "Mighty Kafta, grillad högrevsfärs, rödlök, persilja, sallad, vitlökskräm, tomat",
-          "pris": 149
-        }
-      ],
-      "kalla": "https://tabboulistreet.se/#meny"
+      "status": "fel",
+      "ratter": [],
+      "orsak": "HTTPSConnectionPool(host='tabboulistreet.se', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='tabboulistreet.se', port=443): Failed to establish a new "
     },
     "milles": {
       "status": "saknas",
@@ -3971,11 +3796,6 @@
           "pris": 165
         },
         {
-          "typ": "kott",
-          "namn": "Pytt Bellman med stekt ägg, saltgurka och rödbetor",
-          "pris": 165
-        },
-        {
           "typ": "fisk",
           "namn": "Gravad lax med hovmästarsås och dillstuvad potatis",
           "pris": 210
@@ -4224,50 +4044,9 @@
       "kalla": "https://banacado.com/menus"
     },
     "allegrine": {
-      "status": "ok",
-      "ratter": [
-        {
-          "typ": "kott",
-          "namn": "Ostron ”pochée” —, pocherat ostron, yuzu, fikonolja, forellrom",
-          "pris": 95
-        },
-        {
-          "typ": "kott",
-          "namn": "Nybakad brioche, citronsmör —, gaufrette",
-          "pris": 65
-        },
-        {
-          "typ": "fisk",
-          "namn": "Potatis, stenbitsrom, syrad grädde, gravad citron —, grillad rödräka",
-          "pris": 250
-        },
-        {
-          "typ": "kott",
-          "namn": "Café de paris, persilja —, steak tartare",
-          "pris": 160
-        },
-        {
-          "typ": "kott",
-          "namn": "Anklever, tryffelkrutonger, sauternes —, terrine de foie gras",
-          "pris": 230
-        },
-        {
-          "typ": "kott",
-          "namn": "Ankleverterrine, fikon, Ras El Hanout, portvin, brioche —, svampravioli",
-          "pris": 220
-        },
-        {
-          "typ": "fisk",
-          "namn": "Skogssvamp, agretti, borretanalök, hösttryffel—, abborre",
-          "pris": 195
-        },
-        {
-          "typ": "fisk",
-          "namn": "Enbär, smör, vitlök, kungsmusseron —, bläckfisksallad",
-          "pris": 225
-        }
-      ],
-      "kalla": "https://allegrine.se/menus-allegrine/"
+      "status": "fel",
+      "ratter": [],
+      "orsak": "HTTPSConnectionPool(host='allegrine.se', port=443): Max retries exceeded with url: /menus-allegrine/ (Caused by NewConnectionError(\"HTTPSConnection(host='allegrine.se', port=443): Failed to establish "
     },
     "di-napoli": {
       "status": "saknas",
@@ -4494,49 +4273,8 @@
       "orsak": "ingen menyadress"
     },
     "drottninghof": {
-      "status": "ok",
-      "ratter": [
-        {
-          "typ": "kott",
-          "namn": "Schnitzel, med grönpepparsås, stekt potatis och grönkålssallad",
-          "pris": 145
-        },
-        {
-          "typ": "kott",
-          "namn": "kr, regnbågsfilé, med dillhollandaise, kokt potatis och smörstekta haricots verts",
-          "pris": 145
-        },
-        {
-          "typ": "fisk",
-          "namn": "kr, veckans, veckans pasta, linguine med citrussås, toppad med handskalade räkor och kallrökt lax",
-          "pris": 165
-        },
-        {
-          "typ": "kott",
-          "namn": "kr, veckans burgare, pepper Jack-burgare med senapsdressing, saltgurka, sallad, tomat, silverlök och pommes frites",
-          "pris": 165
-        },
-        {
-          "typ": "kott",
-          "namn": "kr, veckans sallad, chèvresallad med rödbetor, minitomater, rucola, honung och valnötter",
-          "pris": 165
-        },
-        {
-          "typ": "veg",
-          "namn": "kr, veckans veganska, chili sin carne på bönor med ris och avokado",
-          "pris": 165
-        },
-        {
-          "typ": "kott",
-          "namn": "kr, alltid på Drottninghof, köttbullar",
-          "pris": 165
-        },
-        {
-          "typ": "kott",
-          "namn": "kr, schnitzel Cordon Bleu",
-          "pris": 175
-        }
-      ],
+      "status": "saknas",
+      "ratter": [],
       "kalla": "https://www.drottninghof.se/sv/lunch"
     },
     "thai-wok-stugan": {
@@ -4586,20 +4324,9 @@
       "kalla": "https://hamburgerbors.se/mat-dryck/"
     },
     "barbeque-steakhouse": {
-      "status": "ok",
-      "ratter": [
-        {
-          "typ": "kott",
-          "namn": "Vin, (rött, vitt & rosé)",
-          "pris": 65
-        },
-        {
-          "typ": "kott",
-          "namn": "Ölkanna, 1,6L",
-          "pris": 129
-        }
-      ],
-      "kalla": "https://bbqsteakhouse.se/"
+      "status": "fel",
+      "ratter": [],
+      "orsak": "HTTPSConnectionPool(host='bbqsteakhouse.se', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='bbqsteakhouse.se', port=443): Failed to establish a new co"
     },
     "yushi": {
       "status": "saknas",
@@ -4734,50 +4461,9 @@
       "orsak": "ingen menyadress"
     },
     "vallonen": {
-      "status": "ok",
-      "ratter": [
-        {
-          "typ": "kott",
-          "namn": "Hot Shot 4cl, kaffe, Galliano & grädde, irish Coffee, whisky, farinsocker, kaffe, grädde, kaffe Karlsson, baileys, Apels",
-          "pris": 99
-        },
-        {
-          "typ": "kott",
-          "namn": "Något innan, vitlöksbröd, vitlöksbröd toppat med riven hård ost",
-          "pris": 188
-        },
-        {
-          "typ": "kott",
-          "namn": "Pimientos de Padrón Milda, gröna paprikor stekta med havssalt",
-          "pris": 98
-        },
-        {
-          "typ": "kott",
-          "namn": "Chevretoast, grillad Chevre med honung och valnötter på toast",
-          "pris": 169
-        },
-        {
-          "typ": "kott",
-          "namn": "Svamptoast, gräddstuvad svamp på rostat, bröd",
-          "pris": 149
-        },
-        {
-          "typ": "kott",
-          "namn": "Toastskagen Hemlagad, med dill och citron, toppad med löjrom på rostat bröd",
-          "pris": 169
-        },
-        {
-          "typ": "kott",
-          "namn": "Friterade kycklingvingar, slungad i stark glaze, toppad med riven",
-          "pris": 149
-        },
-        {
-          "typ": "fisk",
-          "namn": "Chillifrästa Tigeräkor, tigerräkor frästa i chilli, vitlök, tomatsås & citron",
-          "pris": 169
-        }
-      ],
-      "kalla": "https://vallonen.com/#9AF32691-FA42-4A71-B01C-F748B6D02821"
+      "status": "fel",
+      "ratter": [],
+      "orsak": "HTTPSConnectionPool(host='vallonen.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='vallonen.com', port=443): Failed to establish a new connection"
     },
     "espresso-house-6": {
       "status": "saknas",
@@ -5122,50 +4808,9 @@
       "orsak": "ingen menyadress"
     },
     "tengu": {
-      "status": "ok",
-      "ratter": [
-        {
-          "typ": "kott",
-          "namn": "Light Lager 5% (DRAFT 40 cl), kirrin Ichiban",
-          "pris": 95
-        },
-        {
-          "typ": "kott",
-          "namn": "Light Lager 5% (Bottle) 33cl, omnipollo Pilsner",
-          "pris": 95
-        },
-        {
-          "typ": "kott",
-          "namn": "Gluten-free 33cl, omnipollo Tokyo IPA",
-          "pris": 95
-        },
-        {
-          "typ": "kott",
-          "namn": "IPA 33cl, cocktails, tengu GT",
-          "pris": 110
-        },
-        {
-          "typ": "kott",
-          "namn": "Gin, Tonic & Yuzu, negroni",
-          "pris": 155
-        },
-        {
-          "typ": "kott",
-          "namn": "Gin, Berto & Campari, umeshu soda",
-          "pris": 155
-        },
-        {
-          "typ": "kott",
-          "namn": "Umeshu & Soda, whiskey Highball",
-          "pris": 155
-        },
-        {
-          "typ": "kott",
-          "namn": "Japanese whiskey & soda, spicy Margarita",
-          "pris": 155
-        }
-      ],
-      "kalla": "https://tengu.se/#tile-2"
+      "status": "fel",
+      "ratter": [],
+      "orsak": "HTTPSConnectionPool(host='tengu.se', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='tengu.se', port=443): Failed to establish a new connection: [Errno"
     },
     "keemchi-3": {
       "status": "saknas",
@@ -5183,30 +4828,9 @@
       "kalla": "https://adamalbin.se/menu"
     },
     "indian-street-food-co": {
-      "status": "ok",
-      "ratter": [
-        {
-          "typ": "kott",
-          "namn": "Day’s Dal, veggies and paneer served with basmati Rice, salad and Naan",
-          "pris": 140
-        },
-        {
-          "typ": "kott",
-          "namn": "Day’s chicken, dal and veggies served with basmati rice, salad and Naan",
-          "pris": 140
-        },
-        {
-          "typ": "kott",
-          "namn": "Day’s lamb, dal and veggies served with basmati rice, salad and Naan",
-          "pris": 155
-        },
-        {
-          "typ": "kott",
-          "namn": "Day’s chicken, lamb and dal served with basmati rice, salad and Naan, indian bread rolls with fillings, spices and sauce",
-          "pris": 165
-        }
-      ],
-      "kalla": "https://www-static.indianstreetfood.com/wp-content/uploads/2026/08/JIT22-LUNCH-260814.pdf"
+      "status": "fel",
+      "ratter": [],
+      "orsak": "HTTPSConnectionPool(host='www-static.indianstreetfood.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/08/JIT22-LUNCH-260814.pdf (Caused by NewConnectionError(\"HTTPSConnection("
     },
     "lejonet-bjornen": {
       "status": "saknas",
@@ -5356,50 +4980,9 @@
       "orsak": "ingen menyadress"
     },
     "tjabba-thai": {
-      "status": "ok",
-      "ratter": [
-        {
-          "typ": "kott",
-          "namn": "Kryddstark papayasallad med chili, vitlÃ¶k och jordnÃ¶tter â, 2, (Poh Pea Pack)",
-          "pris": 155
-        },
-        {
-          "typ": "veg",
-          "namn": "Vegetariska vÃ¥rrullar serverade med sweet chilisÃ¥s â, 3, (Tom Yam Gong) ð¶ï¸ð¶ï¸",
-          "pris": 129
-        },
-        {
-          "typ": "kott",
-          "namn": "Tom Yam soppa med rÃ¤kor, svamp, citrongrÃ¤s, limeblad, tomat, galangal och koriander â, 4, (Pad Hoi Horapa) ð¶ï¸",
-          "pris": 159
-        },
-        {
-          "typ": "fisk",
-          "namn": "Wokade musslor i ostronsÃ¥s med vitlÃ¶k, chili, lÃ¶k, peppar och sÃ¶t basilika â, fisk, 8, (Plaa Tap Tim Tot Grap) ð",
-          "pris": 149
-        },
-        {
-          "typ": "fisk",
-          "namn": "Friterad hel rÃ¶d tilapiafisk med chili sojasÃ¥s â, 9, (Plaa Sam Rod) ð¶ï¸",
-          "pris": 289
-        },
-        {
-          "typ": "fisk",
-          "namn": "Friterad hel rÃ¶d tilapiafisk serverad med sÃ¶tsur sÃ¥s â, 10, (Plaa Rad Prik Geng) ð¶ï¸ð¶ï¸",
-          "pris": 299
-        },
-        {
-          "typ": "fisk",
-          "namn": "Wokade skaldjur med thaibasilika, grÃ¶nsaker, chili och vitlÃ¶k â, 15, (Pat Thai Gong)",
-          "pris": 259
-        },
-        {
-          "typ": "kott",
-          "namn": "Wokade risnudlar med jÃ¤tterÃ¤kor, Ã¤gg, broccoli, bÃ¶ngroddar och jordnÃ¶tter â, 16, (Geng Gong) ð¶ï¸ð¶ï¸ð¶ï¸",
-          "pris": 259
-        }
-      ],
-      "kalla": "https://www.tjabbathai.se/meny"
+      "status": "fel",
+      "ratter": [],
+      "orsak": "HTTPSConnectionPool(host='www.tjabbathai.se', port=443): Max retries exceeded with url: /meny (Caused by NewConnectionError(\"HTTPSConnection(host='www.tjabbathai.se', port=443): Failed to establish a "
     },
     "caffetteria-italiana": {
       "status": "saknas",
@@ -5968,26 +5551,6 @@
         },
         {
           "typ": "kott",
-          "namn": "225 g oxfilÃ©tournedos (av oxfilÃ©ns mittbit skÃ¤r vi ute en, vÃ¤lputsad kalasmÃ¶r bit) med rÃ¶dvins- & bearnaisesÃ¥s, g",
-          "pris": 169
-        },
-        {
-          "typ": "kott",
-          "namn": "Pizza med salsiccia, mozzarella, tomat, Gorgonzola & rucola",
-          "pris": 135
-        },
-        {
-          "typ": "veg",
-          "namn": "Pizza Margherita med tomat, mozzarella, rucola, olivolja & fÃ¤rsk basilika",
-          "pris": 125
-        },
-        {
-          "typ": "kott",
-          "namn": "KÃ¶ttbullar i mild vitpeppargrÃ¤ddsÃ¥s, lingon, saltgurka och potatispurÃ©",
-          "pris": 120
-        },
-        {
-          "typ": "kott",
           "namn": "Varm kycklingsallad med chevrÃ©",
           "pris": 129
         },
@@ -6000,6 +5563,26 @@
           "typ": "kott",
           "namn": "Coppa & mozzarellasallad",
           "pris": 129
+        },
+        {
+          "typ": "kott",
+          "namn": "RÃ¤ksallad med avocado & Ã¤gg",
+          "pris": 139
+        },
+        {
+          "typ": "fisk",
+          "namn": "Tonfisksallad med Ã¤gg",
+          "pris": 127
+        },
+        {
+          "typ": "kott",
+          "namn": "Fetaostsallad med kalamataoliver",
+          "pris": 127
+        },
+        {
+          "typ": "kott",
+          "namn": "Grana Padano 12 mÃ¥nader+ /kg",
+          "pris": 219
         }
       ],
       "kalla": "https://kungstensgatan12.gastrogate.com/lunch/"
@@ -6080,11 +5663,6 @@
       "ratter": [
         {
           "typ": "kott",
-          "namn": "La Carbonara - Spaghetti, guanciale, pecorino romano, äggula, svartpeppar",
-          "pris": 165
-        },
-        {
-          "typ": "kott",
           "namn": "Färska Maccheroni med tryffelsalsiccia, svamp, lök, grädde, salvia, Parmigiano",
           "pris": 155
         },
@@ -6117,6 +5695,11 @@
           "typ": "kott",
           "namn": "Sgroppino, hemgjord citronsorbet rörd med grappa och prosecco",
           "pris": 115
+        },
+        {
+          "typ": "kott",
+          "namn": "Rött / Vitt  Soave /",
+          "pris": 95
         }
       ],
       "kalla": "https://www.adriaristorante.se/menyer"
@@ -6239,14 +5822,8 @@
       "orsak": "ingen menyadress"
     },
     "rolf-de-mare": {
-      "status": "ok",
-      "ratter": [
-        {
-          "typ": "kott",
-          "namn": "Stekt fläsk med löksås och kokt potatis",
-          "pris": 145
-        }
-      ],
+      "status": "saknas",
+      "ratter": [],
       "kalla": "https://apelbergkrogar.com/rolf-de-mare/"
     },
     "la-fleur-cafe-bar": {
@@ -6550,50 +6127,9 @@
       "kalla": "https://babeldeli.com/sv/catering/foretag"
     },
     "la-esquina": {
-      "status": "ok",
-      "ratter": [
-        {
-          "typ": "kott",
-          "namn": "Pan de Cristal med tomat, vitlök & olivolja",
-          "pris": 75
-        },
-        {
-          "typ": "kott",
-          "namn": "Spanish salted potato chips, ett urval av spanska ostar",
-          "pris": 125
-        },
-        {
-          "typ": "kott",
-          "namn": "A selection of Spanish cheeses, friterade Patatas Bravas med het Bravassås",
-          "pris": 75
-        },
-        {
-          "typ": "kott",
-          "namn": "Fries Patatas bravas with spicy Bravas sauce, friterade Pimientos de padron med havssalt",
-          "pris": 75
-        },
-        {
-          "typ": "kott",
-          "namn": "Fried Pimientos de padron with sea salt, spansk potatistsortilla",
-          "pris": 85
-        },
-        {
-          "typ": "kott",
-          "namn": "Spanish potato tortilla, sparrisbroccoli med chili, vitlök & manchego",
-          "pris": 110
-        },
-        {
-          "typ": "fisk",
-          "namn": "Heta räkor i chili & vitlök",
-          "pris": 130
-        },
-        {
-          "typ": "kott",
-          "namn": "Hot shrimps with chili & garlic, boquerones i vinäger",
-          "pris": 95
-        }
-      ],
-      "kalla": "https://laesquina.se/meny/#vekan-lunch"
+      "status": "fel",
+      "ratter": [],
+      "orsak": "HTTPSConnectionPool(host='laesquina.se', port=443): Max retries exceeded with url: /meny/ (Caused by NewConnectionError(\"HTTPSConnection(host='laesquina.se', port=443): Failed to establish a new conne"
     },
     "hannas-cafe-antik": {
       "status": "saknas",
@@ -6626,21 +6162,6 @@
         {
           "typ": "kott",
           "namn": "Biff med bearnaise, rÃ¶dvinssky & pommes",
-          "pris": 149
-        },
-        {
-          "typ": "kott",
-          "namn": "SmÃ¶rstekt sejfilÃ© med skirat smÃ¶r, riven pepparrot, rÃ¤kor och slungad potatis",
-          "pris": 149
-        },
-        {
-          "typ": "kott",
-          "namn": "SkomakarlÃ¥da med rÃ¶dvinssky, purjolÃ¶k, bacon och potatismos",
-          "pris": 149
-        },
-        {
-          "typ": "kott",
-          "namn": "Spaghetti Bolognese",
           "pris": 149
         }
       ],
@@ -6800,50 +6321,9 @@
       "kalla": "https://ligula.se/sv/restauranger/la-gare-stockholm/#menyer-oppettider"
     },
     "zio-s-pasta": {
-      "status": "ok",
-      "ratter": [
-        {
-          "typ": "kott",
-          "namn": "Meny – Zios Pasta, vi gör bästa Italienska pizzan, i Stockholm, njut av våra läckra rätter, gör en beställning nu!, välk",
-          "pris": 119
-        },
-        {
-          "typ": "kott",
-          "namn": "1. Margarita, mozzarella, tomatsås, färsk basilika",
-          "pris": 119
-        },
-        {
-          "typ": "kott",
-          "namn": "2. Funghi, mozzarella, tomatsås, champinjoner",
-          "pris": 119
-        },
-        {
-          "typ": "kott",
-          "namn": "3. Ruccola, mozzarella, tomatsås, ruccola, olivolja",
-          "pris": 119
-        },
-        {
-          "typ": "kott",
-          "namn": "4. Caprese, mozzarella, tomatsås, körsbärstomater, basilika",
-          "pris": 119
-        },
-        {
-          "typ": "kott",
-          "namn": "5. Vesuvio, mozzarella, tomatsås, skinka",
-          "pris": 119
-        },
-        {
-          "typ": "kott",
-          "namn": "6. Capricciosa, mozzarella, tomatsås, skinka, champinjoner",
-          "pris": 125
-        },
-        {
-          "typ": "fisk",
-          "namn": "7. Bussola, mozzarella, tomatsås, räkor, skinka",
-          "pris": 125
-        }
-      ],
-      "kalla": "https://www.ziospasta.se/meny/"
+      "status": "fel",
+      "ratter": [],
+      "orsak": "HTTPSConnectionPool(host='www.ziospasta.se', port=443): Max retries exceeded with url: /meny/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.ziospasta.se', port=443): Failed to establish a n"
     },
     "the-lobby": {
       "status": "saknas",
@@ -6958,9 +6438,9 @@
       "kalla": "https://duvelcafe.com/meny#lunch"
     },
     "kottmastarn": {
-      "status": "saknas",
+      "status": "fel",
       "ratter": [],
-      "kalla": "https://kottmastarn.se/#meny"
+      "orsak": "HTTPSConnectionPool(host='kottmastarn.se', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='kottmastarn.se', port=443): Failed to establish a new connec"
     },
     "espresso-house-10": {
       "status": "saknas",
@@ -7035,25 +6515,9 @@
       "orsak": "ingen menyadress"
     },
     "brasserie-elverket": {
-      "status": "ok",
-      "ratter": [
-        {
-          "typ": "fisk",
-          "namn": "Tonfiskstek med potatiskaka, grönkål-fetaostsallad & soltorkad tomatcrème(L)(Ä)",
-          "pris": 185
-        },
-        {
-          "typ": "kott",
-          "namn": "Grillad Svensk flapsteak med rödvinssky, sauce bearnaise & \"dirty fries\"(L)(Ä)",
-          "pris": 185
-        },
-        {
-          "typ": "kott",
-          "namn": "Kryddbakad spetskål med västerbottencrème, rostad potatis & inlagd gurka(L)(SE)",
-          "pris": 165
-        }
-      ],
-      "kalla": "https://www.brasserieelverket.se/#Dlunch"
+      "status": "fel",
+      "ratter": [],
+      "orsak": "HTTPSConnectionPool(host='www.brasserieelverket.se', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.brasserieelverket.se', port=443): Failed to es"
     },
     "vallhallagrillen": {
       "status": "saknas",
@@ -7300,50 +6764,9 @@
       "orsak": "ingen menyadress"
     },
     "da-peppe-due": {
-      "status": "ok",
-      "ratter": [
-        {
-          "typ": "kott",
-          "namn": "Pane all’ Aglio, grillat lantbrödsskiva med vitlök / Grilled country bread with garlic",
-          "pris": 69
-        },
-        {
-          "typ": "kott",
-          "namn": "Olive Marinate, örtmarinerade oliver / Herb marinated olives",
-          "pris": 78
-        },
-        {
-          "typ": "kott",
-          "namn": "Insalata della Casa, italiensk mixsallad, friterad getost, rödbetor, honungs-och balsamicodressing / Mix salad, fried go",
-          "pris": 169
-        },
-        {
-          "typ": "kott",
-          "namn": "Caprese al Burrata, burrata, marinerade färska coctailtomater med olivolja, basilika & svart peppar / Burrata, marinated",
-          "pris": 164
-        },
-        {
-          "typ": "kott",
-          "namn": "Bruschetta CON PARMIGIANO REGGIANO, italiensk lantbröd med parmaskinka, Roma-tomater, olivolja, basilika, vitlök, balsam",
-          "pris": 164
-        },
-        {
-          "typ": "kott",
-          "namn": "Antipasto Tipico, ett urval av italienska charkuterier med tillbehör / Typicall Italian mix of charcuteries with accesso",
-          "pris": 249
-        },
-        {
-          "typ": "fisk",
-          "namn": "Hummer soppa, krämig hummersoppa / Creamy lobster soup",
-          "pris": 189
-        },
-        {
-          "typ": "fisk",
-          "namn": "Scampi all Aglio, vitlöksfrästa scampi, piri piri, olivolja, persilja serve- ras med tomat carpaccio / Garlic prawns, pi",
-          "pris": 199
-        }
-      ],
-      "kalla": "https://dapeppedue.se/meny/"
+      "status": "fel",
+      "ratter": [],
+      "orsak": "HTTPSConnectionPool(host='dapeppedue.se', port=443): Max retries exceeded with url: /meny/ (Caused by NewConnectionError(\"HTTPSConnection(host='dapeppedue.se', port=443): Failed to establish a new con"
     },
     "the-meat": {
       "status": "ok",
@@ -7654,50 +7077,9 @@
       "orsak": "ingen menyadress"
     },
     "topclass-sushi-dumpling": {
-      "status": "ok",
-      "ratter": [
-        {
-          "typ": "kott",
-          "namn": "Meny | toppclass-sushi.se, hem, meny, kontakt, Ãppettider, bilder, hem, meny, kontakt, Ãppettider, bilder, more, more ",
-          "pris": 109
-        },
-        {
-          "typ": "kott",
-          "namn": "Mix sushi, mellan sushi 11bitar, (4st maki & 7st nigiri)",
-          "pris": 139
-        },
-        {
-          "typ": "kott",
-          "namn": "Stor sushi 15bitar, (5st maki & 10st nigiri)",
-          "pris": 179
-        },
-        {
-          "typ": "veg",
-          "namn": "Vegetarisk sushi 11bitar, (3st avokado, 2 st Ã¤gg, 2st tofu & 4st maki)",
-          "pris": 139
-        },
-        {
-          "typ": "fisk",
-          "namn": "Halstrad lax (grillad) & rÃ¤kor 8/10/12 bitar, 139/159/189, lax & av0kado sushi 8/10/12 bitar, 129/149/179, nigiri sushi",
-          "pris": 179
-        },
-        {
-          "typ": "kott",
-          "namn": "Stor sashimi 18 bitar mix",
-          "pris": 229
-        },
-        {
-          "typ": "fisk",
-          "namn": "Futomaki, (lax, gurka, avokado & krabbfish)",
-          "pris": 119
-        },
-        {
-          "typ": "veg",
-          "namn": "Vegetarisk roll, (gurka, avokado, tofu)",
-          "pris": 119
-        }
-      ],
-      "kalla": "https://toppclass-sushi.se/meny"
+      "status": "fel",
+      "ratter": [],
+      "orsak": "HTTPSConnectionPool(host='toppclass-sushi.se', port=443): Max retries exceeded with url: /meny (Caused by NewConnectionError(\"HTTPSConnection(host='toppclass-sushi.se', port=443): Failed to establish "
     },
     "alegria-tapas-bar": {
       "status": "ok",
